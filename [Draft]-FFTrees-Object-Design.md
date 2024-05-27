@@ -1,7 +1,6 @@
 
 The goal of this page is to document a proposed set of object designs
 
-
 # Objects
 
 |Object|Creation Function|
@@ -52,22 +51,20 @@ Definitions of FFTs
 |2|1|...|...|...|...|...|
 |2|2|...|...|...|...|...|
 
-# tree_stats
-
-A tbl with one-row-per-tree
-
-|tree|n_levels|cues|
-|:----|:-----|:----|
-|1|3|3|
-|2|4|4|
-|3|3|3|
-
-
-
-
-
-
-* in_words
-
-
 # fft_outcomes
+
+
+
+* outcomes_levels
+  * train
+  * test
+
+
+* outcomes_trees
+  * train
+  * test
+
+|tree|level|n_decide|p_decide|n_hi|n_mi|n_cr|n_fa|n_correct|n_error|p_correct|p_error|
+|:----|:----|:----|:----|:----|:----|:----|:----|:----|:-----|:-----|:-----|
+|1|1|10|.10|8|2|NA|NA|8|2|.80|.2|
+
