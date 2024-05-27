@@ -53,14 +53,7 @@ Definitions of FFTs
 
 # fft_outcomes
 
-
-
 * outcomes_levels
-  * train
-  * test
-
-
-* outcomes_trees
   * train
   * test
 
@@ -68,3 +61,23 @@ Definitions of FFTs
 |:----|:----|:----|:----|:----|:----|:----|:----|:----|:-----|:-----|:-----|
 |1|1|10|.10|8|2|NA|NA|8|2|.80|.2|
 
+
+|Column|Definition|Type|
+|:----|:-----|:----|
+|tree|The tree index|integer|
+|level|The level index within a tree|integer|
+|n_decide|The number of cases decided at this level|Integer|
+|p_decide|The proportion of all cases in the data decided at this level|numeric|
+|n_hi|The number of hits at this level|integer|
+|n_mi|The number of misses at this level|integer|
+|n_cr|The number of correct rejections at this level|integer|
+|n_fa|The number of false alarms at this level|integer|
+|n_correct|The number of total correct decisions at this level|integer|
+|n_error|The number of error decisions at this level|integer|
+|p_correct|The proportion of decision at this level that are correct|integer|
+|p_error|The proportion of decision at this level that are errors|integer|
+
+
+* outcomes_trees
+  * train
+  * test
