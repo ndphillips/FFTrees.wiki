@@ -13,7 +13,7 @@ I anticipate that all of these objects will be created within `FFTrees()` and st
 |definitions_tree|Definitions of tree(s) at the tree level of aggregation|Tree|No|No|
 |definitions_node|Definitions of tree(s) at the node level of aggregation|Node|Yes|Yes|
 |outcomes_tree|Outcomes of fft decisions|Tree|Yes|No|
-|outcomes_node|Outcomes of tree decisions |Node|Yes|Yes|
+|outcomes_node|Outcomes of tree decisions |Node|Yes|Possibly|
 |stats_cue|Cue accuracy statistics|Cue|No|No|
 |stats_threshold|Threshold accuracy statistics|Threshold|No|No|
 |params|Parameters used during tree training|Algorithm|No|No|
