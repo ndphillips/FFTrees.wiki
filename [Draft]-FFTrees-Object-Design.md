@@ -127,7 +127,22 @@ Outcomes at the tree level
 
 Decisions and outcomes made at the case level 
 
-|tree|case|truth|decision_result|decision_level|is_correct|is_hi|is_mi|is_cr|is_fa|cost|
-|:---|:---|:----|:--------------|:-------------|:---------|:-------|:----|:----|:----|:----|
-|1|1|Diseased|Diseased|1|TRUE|TRUE|FALSE|FALSE|1|
-|1|2|Diseased|Healthy|2|FALSE|FALSE|TRUE|FALSE|1|
+|tree|case|truth|decision|decision_level|decision_cue|is_correct|is_hi|is_mi|is_cr|is_fa|cost|
+|:---|:---|:----|:--------------|:-------------|:----|:---------|:-------|:----|:----|:----|:----|
+|1|1|TRUE|TRUE|1|"sex"|TRUE|TRUE|FALSE|FALSE|1|
+|1|2|TRUE|FALSE|2|"age"|FALSE|FALSE|TRUE|FALSE|1|
+
+
+|Column|Definition|Type|
+|:----|:-----|:----|
+|tree|The tree index|integer|
+|case|The case index (corresponding to the original data order)|integer|
+|truth|The true criterion value for the case|logical|
+|decision|The tree decision for the case|logical|
+|decision_level|The level at which the case was decided|integer|
+|decision_cue|The cue used to make the decision for the case|character|
+|is_correct|Was the decision correct?|logical|
+|is_hi|Was the decision a hit?|logical|
+|is_mi|Was the decision a miss?|logical|
+|is_cr|Was the decision a correct rejection?|logical|
+|is_fa|Was the decision a false alarm?|logical|
