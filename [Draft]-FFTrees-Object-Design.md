@@ -34,24 +34,40 @@ The goal of this page is to document a proposed set of object designs
   - ...
 ```
 
-# fft_definition
+# definitions
 
 Definitions of FFTs
 
-* definitions_level
-  * A tbl with one-row-per tree / level combination in the tree.
+## definitions_level
+ 
+* A tbl with one-row-per tree / level combination in the tree.
 
-|tree|level|in_words|class|cue_name|direction|threshold|exit|
+### Example
+
+|tree|level|in_words|cue_class|cue_name|decision_direction|decision_threshold|decision_outcome|
 |:----|:----|:----|:----|:----|:----|:----|:-----|
-|1|1|If thal = [rd, fd] then decide Diseased|factor|thal|=|[rd, fd]|1|
-|1|2|If cp != [a], then decide Healthy|factor|cp|!=|[a]|0|
-|1|3|If ca <= 0 then decided Healthy, otherwise decide Diseased|numeric|ca|<|0|.5|
+|1|1|If thal = [rd, fd] then decide Diseased|factor|thal|=|[rd, fd]|TRUE|
+|1|2|If cp != [a], then decide Healthy|factor|cp|!=|[a]|FALSE|
+|1|3|If ca <= 0 then decided Healthy, otherwise decide Diseased|numeric|ca|<|0|FALSE|
 |2|1|...|...|...|...|...|
 |2|2|...|...|...|...|...|
 
-# fft_outcomes
+### Columns 
 
-* outcomes_level
+|Column|Definition|Type|
+|:----|:-----|:----|
+|tree|The tree index|integer|
+|level|The level index|integer|
+|in_words|A description of the level 'in words'|integer|
+|cue_class|The class of the cue at the level|character|
+|cue_name|The name of the cue at the level|character|
+|decision_direction|The direction of the decision for the current level| character|
+|decision_threshold|The threshold for the decision at the current level|character|
+|decision_outcome|The outcome of the decision at the current level|logical|
+
+# outcomes
+
+## outcomes_level
 
 Outcomes at the tree:level level
 
@@ -66,7 +82,7 @@ Outcomes at the tree:level level
 |2|2|x|x|x|x|x|x|x|x|x|x|6|
 |2|3|x|x|x|x|x|x|x|x|x|x|10|
 
-### Definitions
+### Columns
 
 |Column|Definition|Type|
 |:----|:-----|:----|
@@ -95,7 +111,7 @@ Outcomes at the tree:level level
 |p_cum_error|The cumulative proportion of decision up to and including  this level that are errors|integer|
 |cost_cum|The cumulative total cost across all decisions up to and including this level|numeric|## ## 
 
-* outcomes_tree
+## outcomes_tree
 
 Outcomes at the tree level
 
@@ -107,7 +123,7 @@ Outcomes at the tree level
 |2|x|x|x|x|x|x|x|x|x|x|
 |3|x|x|x|x|x|x|x|x|x|x|
 
-### Definitions
+### Columns
 
 |Column|Definition|Type|
 |:----|:-----|:----|
@@ -123,15 +139,18 @@ Outcomes at the tree level
 |p_correct|The proportion of decisions that are correct across all tree levels|integer|
 |p_error|The proportion of decisions hat are errors across all tree levels|integer|
 
-* outcomes_case
+## outcomes_case
 
 Decisions and outcomes made at the case level 
+
+### Example
 
 |tree|case|truth|decision|decision_level|decision_cue|is_correct|is_hi|is_mi|is_cr|is_fa|cost|
 |:---|:---|:----|:--------------|:-------------|:----|:---------|:-------|:----|:----|:----|:----|
 |1|1|TRUE|TRUE|1|"sex"|TRUE|TRUE|FALSE|FALSE|1|
 |1|2|TRUE|FALSE|2|"age"|FALSE|FALSE|TRUE|FALSE|1|
 
+### Columns
 
 |Column|Definition|Type|
 |:----|:-----|:----|
