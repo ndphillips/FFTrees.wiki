@@ -11,6 +11,7 @@ I anticipate that all of these objects will be created within `FFTrees()` and st
 
 |Object|Description|Resolution|Used in plot.FFTrees|Used in plot_tree|Used in predict.FFTrees()|
 |:------|:-----------|:----|:---|:----|:----|
+|definitions_tree|Definitions of tree(s) at the tree level of aggregation|Node|No|No|No|
 |definitions_node|Definitions of tree(s) at the node level of aggregation|Node|Yes|Yes|Yes|
 |outcomes_tree|Outcomes of fft decisions|Tree|Yes|No|No|
 |outcomes_node|Outcomes of tree decisions |Node|Yes|Possibly|No|
