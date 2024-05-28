@@ -5,11 +5,9 @@ The goal of this page is to document a proposed set of object designs
 
 |Object|Creation Function|
 |:------|:-----------|
-|fftrees|`fft_create_fftrees()`|
-|fft_definition|`fft_create_definition()`|
-|fft_level_stats|`fft_create_level_stats()`|
-|fft_decisions|`fft_create_decisions()`|
-|fft_accuracy|`fft_create_accuracy()`|
+|level_definitions||
+|level_outcomes||
+|tree_outcomes||
 
 # fftrees
 
@@ -40,7 +38,7 @@ The goal of this page is to document a proposed set of object designs
 
 Definitions of FFTs
 
-* tree_definitions
+* definitions_level
   * A tbl with one-row-per tree / level combination in the tree.
 
 |tree|level|in_words|class|cue_name|direction|threshold|exit|
