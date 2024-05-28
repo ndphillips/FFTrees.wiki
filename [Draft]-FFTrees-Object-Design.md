@@ -38,6 +38,17 @@ The goal of this page is to document a proposed set of object designs
 
 Definitions of FFTs
 
+## definitions_tree
+
+### Example
+
+|tree|in_words|n_levels|n_cues|
+|:----|:------|:-------|:----|
+|1|If thal = [rd, fd] then decide Diseased. If cp != [a], then decide Healthy. If ca <= 0 then decided Healthy, otherwise decide Diseased|3|3|
+|2|If thal != [rd, fd] then decide Healthy, otherwise decide Diseased|1|1|
+
+### Columns
+
 ## definitions_level
  
 * A tbl with one-row-per tree / level combination in the tree.
