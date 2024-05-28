@@ -5,10 +5,10 @@ The goal of this page is to document a proposed set of object designs
 
 |Object|Description|Resolution|
 |:------|:-----------|:----|
-|definitions_tree|Definitions of tree(s) at the tree level of aggregation|Tree:Level|
-|definitions_node|Definitions of tree(s) at the node level of aggregation|Tree:Level|
-|outcomes_node|Outcomes of tree decisions |Tree:Level|
+|definitions_tree|Definitions of tree(s) at the tree level of aggregation|Tree|
+|definitions_node|Definitions of tree(s) at the node level of aggregation|Node|
 |outcomes_tree|Outcomes of fft decisions|Tree|
+|outcomes_node|Outcomes of tree decisions |Node|
 
 # definitions
 
