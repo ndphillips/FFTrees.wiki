@@ -40,7 +40,7 @@ The goal of this page is to document a proposed set of object designs
 
 Definitions of FFTs
 
-* definition_levels
+* tree_definitions
   * A tbl with one-row-per tree / level combination in the tree.
 
 |tree|level|in_words|class|cue_name|direction|threshold|exit|
