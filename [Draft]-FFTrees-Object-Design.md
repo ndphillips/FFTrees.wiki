@@ -67,6 +67,36 @@ Definitions of FFTs
 
 # outcomes
 
+Outcome information at different levels of aggregation.
+
+## outcomes_tree
+
+Outcomes at the tree level
+
+### Example
+
+|tree|n_decide|n_hi|n_mi|n_cr|n_fa|n_correct|n_error|cost|p_correct|p_error|
+|:----|:----|:----|:----|:----|:----|:----|:----|:-----|:-----|:----|
+|1|30|8|2|12|8|20|10|10|.67|33|
+|2|x|x|x|x|x|x|x|x|x|x|
+|3|x|x|x|x|x|x|x|x|x|x|
+
+### Columns
+
+|Column|Definition|Type|
+|:----|:-----|:----|
+|tree|The tree index|integer|
+|n_decide|The number of cases decided by this tree|Integer|
+|n_hi|The number of hits across all tree levels|integer|
+|n_mi|The number of misses across all level|integer|
+|n_cr|The number of correct rejections across all tree levels|integer|
+|n_fa|The number of false alarms across all tree levels|integer|
+|n_correct|The number of total correct decisions at this level|integer|
+|n_error|The number of error decisions across all tree levels|integer|
+|cost|The total cost across all decisions across all tree levels|numeric|
+|p_correct|The proportion of decisions that are correct across all tree levels|integer|
+|p_error|The proportion of decisions hat are errors across all tree levels|integer|
+
 ## outcomes_level
 
 Outcomes at the tree:level level
@@ -110,34 +140,6 @@ Outcomes at the tree:level level
 |p_cum_correct|The cumulative proportion of decision up to and including  this level that are correct|integer|
 |p_cum_error|The cumulative proportion of decision up to and including  this level that are errors|integer|
 |cost_cum|The cumulative total cost across all decisions up to and including this level|numeric|## ## 
-
-## outcomes_tree
-
-Outcomes at the tree level
-
-### Example
-
-|tree|n_decide|n_hi|n_mi|n_cr|n_fa|n_correct|n_error|cost|p_correct|p_error|
-|:----|:----|:----|:----|:----|:----|:----|:----|:-----|:-----|:----|
-|1|30|8|2|12|8|20|10|10|.67|33|
-|2|x|x|x|x|x|x|x|x|x|x|
-|3|x|x|x|x|x|x|x|x|x|x|
-
-### Columns
-
-|Column|Definition|Type|
-|:----|:-----|:----|
-|tree|The tree index|integer|
-|n_decide|The number of cases decided by this tree|Integer|
-|n_hi|The number of hits across all tree levels|integer|
-|n_mi|The number of misses across all level|integer|
-|n_cr|The number of correct rejections across all tree levels|integer|
-|n_fa|The number of false alarms across all tree levels|integer|
-|n_correct|The number of total correct decisions at this level|integer|
-|n_error|The number of error decisions across all tree levels|integer|
-|cost|The total cost across all decisions across all tree levels|numeric|
-|p_correct|The proportion of decisions that are correct across all tree levels|integer|
-|p_error|The proportion of decisions hat are errors across all tree levels|integer|
 
 ## outcomes_case
 
