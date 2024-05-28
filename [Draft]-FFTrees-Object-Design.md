@@ -3,11 +3,11 @@ The goal of this page is to document a proposed set of object designs
 
 # Objects
 
-|Object|Creation Function|
-|:------|:-----------|
-|definitions_level||
-|outcomes_level||
-|outcomes_tree||
+|Object|Description|Resolution|
+|:------|:-----------|:----|
+|definitions_level|Definitions of tree(s)|Tree:Level|
+|outcomes_level|Outcomes of tree decisions |Tree:Level|
+|outcomes_tree|Outcomes of fft decisions|Tree|
 
 # fftrees
 
@@ -122,3 +122,9 @@ Outcomes at the tree level
 |cost|The total cost across all decisions across all tree levels|numeric|
 |p_correct|The proportion of decisions that are correct across all tree levels|integer|
 |p_error|The proportion of decisions hat are errors across all tree levels|integer|
+
+# fft_decisions
+
+|tree|case|truth|decision_result|decision_level|is_correct|is_error|is_hi|is_mi|is_cr|is_fa|cost|
+|:---|:---|:----|:--------------|:-------------|:---------|:-------|:----|:----|:----|:----|:---|
+|1|1|Diseased|Diseased|1|TRUE|FALSE|TRUE|FALSE|FALSE|1|
