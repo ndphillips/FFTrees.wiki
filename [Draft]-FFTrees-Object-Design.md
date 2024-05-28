@@ -174,9 +174,17 @@ Decisions and outcomes made at the case level
 
 Cue accuracy statistics using best fitting threshold for that cue
 
+### Example
+
+### Columns
+
 ## stats_threshold
 
 Cue accuracy statistics for a specific threshold
+
+### Example
+
+### Columns
 
 ## params
 
