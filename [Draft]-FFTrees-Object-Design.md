@@ -170,6 +170,14 @@ Decisions and outcomes made at the case level
 |is_cr|Was the decision a correct rejection?|logical|
 |is_fa|Was the decision a false alarm?|logical|
 
+## stats_cue
+
+Cue accuracy statistics using best fitting threshold for that cue
+
+## stats_threshold
+
+Cue accuracy statistics for a specific threshold
+
 ## params
 
 List of all algorithm training parameters
