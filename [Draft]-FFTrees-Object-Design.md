@@ -49,6 +49,14 @@ Definitions of FFTs
 
 ### Columns
 
+|Column|Definition|Type|
+|:----|:-----|:----|
+|tree|The tree index|integer|
+|in_words|The tree definition in words|character|
+|n_levels|The number of levels in the tree|integer|
+|n_cues|The number of cues used in the tree|integer|
+
+
 ## definitions_level
  
 * A tbl with one-row-per tree / level combination in the tree.
