@@ -5,9 +5,9 @@ The goal of this page is to document a proposed set of object designs
 
 |Object|Creation Function|
 |:------|:-----------|
-|level_definitions||
-|level_outcomes||
-|tree_outcomes||
+|definitions_level||
+|outcomes_level||
+|outcomes_tree||
 
 # fftrees
 
