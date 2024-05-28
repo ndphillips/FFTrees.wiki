@@ -8,15 +8,15 @@ I anticipate that all of these objects will be created within `FFTrees()` and st
 
 # Objects
 
-|Object|Description|Resolution|
-|:------|:-----------|:----|
-|definitions_tree|Definitions of tree(s) at the tree level of aggregation|Tree|
-|definitions_node|Definitions of tree(s) at the node level of aggregation|Node|
-|outcomes_tree|Outcomes of fft decisions|Tree|
-|outcomes_node|Outcomes of tree decisions |Node|
-|stats_cue|Cue accuracy statistics|Cue|
-|stats_threshold|Threshold accuracy statistics|Threshold|
-|params|Parameters used during tree training|Algorithm|
+|Object|Description|Resolution|Used in plot.FFTrees|
+|:------|:-----------|:----|:---|:----|
+|definitions_tree|Definitions of tree(s) at the tree level of aggregation|Tree|Yes|
+|definitions_node|Definitions of tree(s) at the node level of aggregation|Node|No|
+|outcomes_tree|Outcomes of fft decisions|Tree|Yes|
+|outcomes_node|Outcomes of tree decisions |Node|Yes|
+|stats_cue|Cue accuracy statistics|Cue|No|
+|stats_threshold|Threshold accuracy statistics|Threshold|No|
+|params|Parameters used during tree training|Algorithm|No|
 
 # definitions
 
