@@ -1,5 +1,8 @@
 
-The goal of this page is to document a proposed set of object designs
+The goal of this page is to document a proposed set of object designs for core internal objects within FFTrees. These objects should satisfy the following specifications
+
+* Consistent naming
+* Captures information at different levels of aggregation (i.e.; tree vs. node vs. case)
 
 # Objects
 
