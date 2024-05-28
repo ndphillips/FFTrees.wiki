@@ -14,6 +14,7 @@ I anticipate that all of these objects will be created within `FFTrees()` and st
 |definitions_node|Definitions of tree(s) at the node level of aggregation|Node|
 |outcomes_tree|Outcomes of fft decisions|Tree|
 |outcomes_node|Outcomes of tree decisions |Node|
+|params|Parameters used during tree training|Algorithm|
 
 # definitions
 
@@ -166,3 +167,7 @@ Decisions and outcomes made at the case level
 |is_mi|Was the decision a miss?|logical|
 |is_cr|Was the decision a correct rejection?|logical|
 |is_fa|Was the decision a false alarm?|logical|
+
+## params
+
+List of all algorithm training parameters
