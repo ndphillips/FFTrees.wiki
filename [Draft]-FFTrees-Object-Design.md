@@ -47,7 +47,7 @@ Notes
 
 ## definitions_node
  
-* A tbl with one-row-per tree / node combination in the tree.
+Definitions of tree(s) at the node level
 
 ### Example
 
@@ -78,7 +78,7 @@ Outcome information at different levels of aggregation.
 
 ## outcomes_tree
 
-Outcomes at the tree level
+Outcomes at the tree level aggregated across all cases in the data (train or test)
 
 ### Example
 
@@ -106,7 +106,7 @@ Outcomes at the tree level
 
 ## outcomes_node
 
-Outcomes at the tree:node level
+Outcomes at the node level across all cases decided at that node.
 
 ### Example
 
