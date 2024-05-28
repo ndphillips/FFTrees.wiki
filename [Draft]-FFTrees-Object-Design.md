@@ -128,6 +128,6 @@ Outcomes at the tree level
 Decisions and outcomes made at the case level 
 
 |tree|case|truth|decision_result|decision_level|is_correct|is_hi|is_mi|is_cr|is_fa|cost|
-|:---|:---|:----|:--------------|:-------------|:---------|:-------|:----|:----|:----|:----|:---|
+|:---|:---|:----|:--------------|:-------------|:---------|:-------|:----|:----|:----|:----|
 |1|1|Diseased|Diseased|1|TRUE|TRUE|FALSE|FALSE|1|
 |1|2|Diseased|Healthy|2|FALSE|FALSE|TRUE|FALSE|1|
