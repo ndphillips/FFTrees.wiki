@@ -16,8 +16,8 @@ I anticipate that all of these objects will be created within `FFTrees()` and st
 |definitions_node|Definitions of tree(s) at the node level of aggregation|Node|Yes|Yes|Yes|
 |outcomes_tree|Outcomes of fft decisions|Tree|Yes|No|No|
 |outcomes_node|Outcomes of tree decisions |Node|Yes|Possibly|No|
-|stats_cue|Cue accuracy statistics|Cue|No|No|No|
-|stats_threshold|Threshold accuracy statistics|Threshold|No|No|No|
+|outcomes_cue|Cue accuracy statistics|Cue|No|No|No|
+|outcomes_threshold|Threshold accuracy statistics|Threshold|No|No|No|
 |params|Parameters used during tree training|Algorithm|No|No|No|
 |metadata_training|Metadata about the training dataset|Algorithm|No|No|No|
 
@@ -214,9 +214,7 @@ Decisions and outcomes made at the case level
 |is_cr|Was the decision a correct rejection?|logical|
 |is_fa|Was the decision a false alarm?|logical|
 
-## Stats
-
-### stats_cue
+### outcomes_cue
 
 Cue accuracy statistics using best fitting threshold for that cue
 
@@ -224,7 +222,7 @@ Cue accuracy statistics using best fitting threshold for that cue
 
 #### Columns
 
-### stats_threshold
+### outcomes_threshold
 
 Cue accuracy statistics for a specific threshold
 
