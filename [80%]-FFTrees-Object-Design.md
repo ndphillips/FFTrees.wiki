@@ -107,6 +107,22 @@ Outcomes at the tree level aggregated across all cases in the data (train or tes
 |p_correct|The proportion of decisions that are correct across all tree nodes|integer|
 |p_error|The proportion of decisions hat are errors across all tree nodes|integer|
 
+### Function
+
+Summarise node level outcomes to tree level.
+
+```
+summarise_outcomes_tree <- function(outcomes_node) {
+
+outcomes_tree <- outcomes_node |>
+  dplyr::group_by(tree) |>
+   ... # Summarise node level outcomes to the tree level
+
+return(outcomes_tree)
+
+}
+```
+
 ### outcomes_node
 
 Outcomes at the node level across all cases decided at that node.
@@ -238,17 +254,7 @@ List of training metadata
 * cue_names
 * formula
 
-# Functions
 
-## summarise_outcomes_tree(outcomes_node)
-
-Summarise node level outcomes to tree level.
-
-```
-summarise_outcomes_tree <- function(outcomes_node) {
-
-}
-```
 
 ## summarise_outcomes_node(outcomes_case)
 
