@@ -16,8 +16,8 @@ I anticipate that all of these objects will be created within `FFTrees()` and st
 |definitions_node|Definitions of tree(s) at the node level of aggregation|Node|Yes|Yes|Yes|
 |outcomes_tree|Outcomes of fft decisions|Tree|Yes|No|No|
 |outcomes_node|Outcomes of tree decisions |Node|Yes|Possibly|No|
-|outcomes_cue|Cue accuracy statistics|Cue|No|No|No|
-|outcomes_threshold|Threshold accuracy statistics|Threshold|No|No|No|
+|outcomes_cue|Outcomes of cue based decisions using chosen threshold |Cue|No|No|No|
+|outcomes_threshold|Outcomes of cue based decisions across multiple thresholds|Threshold|No|No|No|
 |params|Parameters used during tree training|Algorithm|No|No|No|
 |metadata_training|Metadata about the training dataset|Algorithm|No|No|No|
 
