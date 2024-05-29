@@ -109,7 +109,6 @@ Outcomes at the tree level aggregated across all cases in the data (train or tes
 
 #### Function
 
-
 ```
 #' Create tree level outcomes by summarizing node level outcomes
 #' @param outcomes_node tbl. A table of outcomes summarized at the node level
@@ -221,6 +220,23 @@ Cue accuracy statistics using best fitting threshold for that cue
 #### Example
 
 #### Columns
+
+#### Function
+
+```
+# 'Create outcomes at the cue level by summarizing threshold level outcomes.
+#' @param outcomes_threshold tbl. A table of outcomes summarized at the threshold level
+#' @return tbl. A tbl of node level outcomes
+
+create_outcomes_cue <- function(outcomes_threshold) {
+
+outcomes_cue <- outcomes_threshold |>
+  dplyr::group_by(cue) |>
+   ... # Summarise case level outcomes to the cue level
+
+return(outcomes_cue)
+
+}
 
 ### outcomes_threshold
 
