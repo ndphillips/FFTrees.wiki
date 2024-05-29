@@ -198,6 +198,26 @@ Cue accuracy statistics for a specific threshold
 
 List of all algorithm training parameters
 
+* algorithm
+* goal
+* goal.chase
+* goal.threshold
+* max.levels
+* numthresh.method
+* numthresh.n
+* repeat.cues
+* stopping.rule
+* stopping.par
+* sens.w
+* cost.outcomes
+* cost.cues
+* main
+* decision.labels
+* my.goal
+* my.goal.fun
+* my.tree
+* quiet
+
 ## metadata_training
 
 List of training metadata
