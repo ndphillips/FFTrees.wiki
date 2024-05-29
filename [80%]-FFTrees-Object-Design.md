@@ -259,6 +259,8 @@ return(outcomes_cue)
 
 }
 
+```
+
 ### outcomes_threshold
 
 Cue accuracy statistics for a specific threshold
