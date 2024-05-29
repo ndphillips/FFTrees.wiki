@@ -19,6 +19,7 @@ I anticipate that all of these objects will be created within `FFTrees()` and st
 |stats_cue|Cue accuracy statistics|Cue|No|No|No|
 |stats_threshold|Threshold accuracy statistics|Threshold|No|No|No|
 |params|Parameters used during tree training|Algorithm|No|No|No|
+|metadata_training|Metadata about the training dataset|Algorithm|No|No|No|
 
 # definitions
 
@@ -196,3 +197,11 @@ Cue accuracy statistics for a specific threshold
 ## params
 
 List of all algorithm training parameters
+
+## metadata_training
+
+List of training metadata
+
+* criterion_name
+* cue_names
+* formula
