@@ -21,7 +21,7 @@ I anticipate that all of these objects will be created within `FFTrees()` and st
 |params|Parameters used during tree training|Algorithm|No|No|No|
 |metadata_training|Metadata about the training dataset|Algorithm|No|No|No|
 
-## definitions
+## Definitions
 
 Definitions of FFTs
 
@@ -75,7 +75,7 @@ Definitions of tree(s) at the node level
 |decision_threshold|The threshold for the decision at the current level|character|
 |decision_outcome|The outcome of the decision at the current level|logical|
 
-## outcomes
+## Outcomes
 
 Outcome information at different levels of aggregation.
 
