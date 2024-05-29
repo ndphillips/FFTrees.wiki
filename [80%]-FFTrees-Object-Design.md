@@ -178,6 +178,8 @@ Decisions and outcomes made at the case level
 |is_cr|Was the decision a correct rejection?|logical|
 |is_fa|Was the decision a false alarm?|logical|
 
+## Stats
+
 ### stats_cue
 
 Cue accuracy statistics using best fitting threshold for that cue
@@ -193,6 +195,8 @@ Cue accuracy statistics for a specific threshold
 #### Example
 
 #### Columns
+
+## Params
 
 ### params
 
@@ -218,7 +222,9 @@ List of all algorithm training parameters
 * my.tree
 * quiet
 
-## metadata_training
+## Metadata
+
+### metadata_training
 
 List of training metadata
 
