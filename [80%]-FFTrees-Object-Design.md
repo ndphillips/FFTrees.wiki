@@ -237,3 +237,25 @@ List of training metadata
 * criterion_name
 * cue_names
 * formula
+
+# Functions
+
+## summarise_outcomes_tree(outcomes_node)
+
+Summarise node level outcomes to tree level.
+
+```
+summarise_outcomes_tree <- function(outcomes_node) {
+
+}
+```
+
+## summarise_outcomes_node(outcomes_case)
+
+Summarise case level outcomes to node level.
+
+```
+summarise_outcomes_node <- function(outcomes_case) {
+
+}
+```
