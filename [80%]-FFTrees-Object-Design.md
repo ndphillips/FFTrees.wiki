@@ -109,9 +109,12 @@ Outcomes at the tree level aggregated across all cases in the data (train or tes
 
 #### Function
 
-Create tree level outcomes by summarizing node level outcomes
 
 ```
+#' Create tree level outcomes by summarizing node level outcomes
+#' @param outcomes_node tbl. A table of outcomes summarized at the node level
+#' @return tbl. A tbl of tree level outcomes
+
 create_outcomes_tree <- function(outcomes_node) {
 
 outcomes_tree <- outcomes_node |>
@@ -169,9 +172,11 @@ Outcomes at the node level across all cases decided at that node.
 
 #### Function
 
-Create outcomes at the node level by summarise case level outcomes.
-
 ```
+# 'Create outcomes at the node level by summarizing case level outcomes.
+#' @param outcomes_case tbl. A table of outcomes summarized at the case level
+#' @return tbl. A tbl of node level outcomes
+
 create_outcomes_node <- function(outcomes_case) {
 
 outcomes_node <- outcomes_case |>
@@ -181,7 +186,6 @@ outcomes_node <- outcomes_case |>
 return(outcomes_node)
 
 }
-
 ```
 ### outcomes_case
 
