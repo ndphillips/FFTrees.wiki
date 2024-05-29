@@ -221,6 +221,27 @@ Cue accuracy statistics using best fitting threshold for that cue
 
 #### Columns
 
+|Column|Definition|Type|
+|:----|:-----|:----|
+|cue|The cue|character|
+|class|The cue class|character|
+|threshold|||
+|direction|||
+|n_decide|||
+|n_hi|||
+|n_fa|||
+|n_mi|||
+|n_cr|||
+|sens|||
+|spec|||
+|ppv|||
+|npv|||
+|acc|||
+|bacc|||
+|wacc|||
+|dprime|||
+|cost|||
+
 #### Function
 
 ```
@@ -245,6 +266,10 @@ Cue accuracy statistics for a specific threshold
 #### Example
 
 #### Columns
+
+* Same as columns for `outcomes_cue`
+
+#### Function
 
 ## Params
 
