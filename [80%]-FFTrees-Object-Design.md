@@ -167,6 +167,22 @@ Outcomes at the node level across all cases decided at that node.
 |p_cum_error|The cumulative proportion of decision up to and including  this node that are errors|integer|
 |cost_cum|The cumulative total cost across all decisions up to and including this node|numeric|## ## 
 
+#### Function
+
+Summarise case level outcomes to node level.
+
+```
+summarise_outcomes_node <- function(outcomes_case) {
+
+outcomes_node <- outcomes_case |>
+  dplyr::group_by(tree, node) |>
+   ... # Summarise case level outcomes to the tree:node level
+
+return(outcomes_node)
+
+}
+
+```
 ### outcomes_case
 
 Decisions and outcomes made at the case level 
@@ -253,15 +269,3 @@ List of training metadata
 * criterion_name
 * cue_names
 * formula
-
-
-
-## summarise_outcomes_node(outcomes_case)
-
-Summarise case level outcomes to node level.
-
-```
-summarise_outcomes_node <- function(outcomes_case) {
-
-}
-```
