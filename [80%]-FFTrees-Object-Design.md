@@ -107,7 +107,7 @@ Outcomes at the tree level aggregated across all cases in the data (train or tes
 |p_correct|The proportion of decisions that are correct across all tree nodes|integer|
 |p_error|The proportion of decisions hat are errors across all tree nodes|integer|
 
-### Function
+#### Function
 
 Summarise node level outcomes to tree level.
 
