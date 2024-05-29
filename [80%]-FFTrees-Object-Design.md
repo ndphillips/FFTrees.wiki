@@ -198,7 +198,7 @@ Cue accuracy statistics for a specific threshold
 
 ## Params
 
-### params
+### params_algorithm
 
 List of all algorithm training parameters
 
@@ -215,11 +215,17 @@ List of all algorithm training parameters
 * sens.w
 * cost.outcomes
 * cost.cues
-* main
-* decision.labels
 * my.goal
 * my.goal.fun
 * my.tree
+
+## params_labels
+
+* main
+* decision.labels
+
+## params_developer
+
 * quiet
 
 ## Metadata
