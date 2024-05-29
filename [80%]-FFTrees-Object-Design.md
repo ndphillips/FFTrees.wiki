@@ -21,25 +21,25 @@ I anticipate that all of these objects will be created within `FFTrees()` and st
 |params|Parameters used during tree training|Algorithm|No|No|No|
 |metadata_training|Metadata about the training dataset|Algorithm|No|No|No|
 
-# definitions
+## definitions
 
 Definitions of FFTs
 
-## definitions_tree
+### definitions_tree
 
 Definition(s) of tree(s) at the tree level
 
 Notes
 * I'm not totally sure if this object is useful if we also have the `definitions_node` object below. I can't think of a use-case where you would want this object and not `definitions_node`. 
 
-### Example
+#### Example
 
 |tree|in_words|n_nodes|n_cues|
 |:----|:------|:-------|:----|
 |1|If thal = [rd, fd] then decide Diseased. If cp != [a], then decide Healthy. If ca <= 0 then decided Healthy, otherwise decide Diseased|3|3|
 |2|If thal != [rd, fd] then decide Healthy, otherwise decide Diseased|1|1|
 
-### Columns
+#### Columns
 
 |Column|Definition|Type|
 |:----|:-----|:----|
@@ -48,11 +48,11 @@ Notes
 |n_nodes|The number of nodes in the tree|integer|
 |n_cues|The number of cues used in the tree|integer|
 
-## definitions_node
+### definitions_node
  
 Definitions of tree(s) at the node level
 
-### Example
+#### Example
 
 |tree|node|in_words|cue_class|cue_name|decision_direction|decision_threshold|decision_outcome|
 |:----|:----|:----|:----|:----|:----|:----|:-----|
@@ -62,7 +62,7 @@ Definitions of tree(s) at the node level
 |2|1|...|...|...|...|...|
 |2|2|...|...|...|...|...|
 
-### Columns 
+#### Columns 
 
 |Column|Definition|Type|
 |:----|:-----|:----|
@@ -75,15 +75,15 @@ Definitions of tree(s) at the node level
 |decision_threshold|The threshold for the decision at the current level|character|
 |decision_outcome|The outcome of the decision at the current level|logical|
 
-# outcomes
+## outcomes
 
 Outcome information at different levels of aggregation.
 
-## outcomes_tree
+### outcomes_tree
 
 Outcomes at the tree level aggregated across all cases in the data (train or test)
 
-### Example
+#### Example
 
 |tree|n_decide|n_hi|n_mi|n_cr|n_fa|n_correct|n_error|cost|p_correct|p_error|
 |:----|:----|:----|:----|:----|:----|:----|:----|:-----|:-----|:----|
@@ -91,7 +91,7 @@ Outcomes at the tree level aggregated across all cases in the data (train or tes
 |2|x|x|x|x|x|x|x|x|x|x|
 |3|x|x|x|x|x|x|x|x|x|x|
 
-### Columns
+#### Columns
 
 |Column|Definition|Type|
 |:----|:-----|:----|
@@ -107,11 +107,11 @@ Outcomes at the tree level aggregated across all cases in the data (train or tes
 |p_correct|The proportion of decisions that are correct across all tree nodes|integer|
 |p_error|The proportion of decisions hat are errors across all tree nodes|integer|
 
-## outcomes_node
+### outcomes_node
 
 Outcomes at the node level across all cases decided at that node.
 
-### Example
+#### Example
 
 |tree|node|n_decide|p_decide|n_hi|n_mi|n_cr|n_fa|n_correct|n_error|p_correct|p_error|cost|n_cum_decide|p_cum_decide|n_cum_hi|n_cum_mi|n_cum_cr|n_cum_fa|n_cum_correct|n_cum_error|p_cum_correct|p_cum_error|cost_cum|
 |:----|:----|:----|:----|:----|:----|:----|:----|:----|:-----|:-----|:-----|:----|:----|:----|:----|:----|:----|:----|:-----|:-----|:-----|:-----|:-----|
@@ -122,7 +122,7 @@ Outcomes at the node level across all cases decided at that node.
 |2|2|x|x|x|x|x|x|x|x|x|x|6|
 |2|3|x|x|x|x|x|x|x|x|x|x|10|
 
-### Columns
+#### Columns
 
 |Column|Definition|Type|
 |:----|:-----|:----|
@@ -151,18 +151,18 @@ Outcomes at the node level across all cases decided at that node.
 |p_cum_error|The cumulative proportion of decision up to and including  this node that are errors|integer|
 |cost_cum|The cumulative total cost across all decisions up to and including this node|numeric|## ## 
 
-## outcomes_case
+### outcomes_case
 
 Decisions and outcomes made at the case level 
 
-### Example
+#### Example
 
 |tree|case|truth|decision|decision_node|decision_cue|is_correct|is_hi|is_mi|is_cr|is_fa|cost|
 |:---|:---|:----|:--------------|:-------------|:----|:---------|:-------|:----|:----|:----|:----|
 |1|1|TRUE|TRUE|1|"sex"|TRUE|TRUE|FALSE|FALSE|1|
 |1|2|TRUE|FALSE|2|"age"|FALSE|FALSE|TRUE|FALSE|1|
 
-### Columns
+#### Columns
 
 |Column|Definition|Type|
 |:----|:-----|:----|
@@ -178,23 +178,23 @@ Decisions and outcomes made at the case level
 |is_cr|Was the decision a correct rejection?|logical|
 |is_fa|Was the decision a false alarm?|logical|
 
-## stats_cue
+### stats_cue
 
 Cue accuracy statistics using best fitting threshold for that cue
 
-### Example
+#### Example
 
-### Columns
+#### Columns
 
-## stats_threshold
+### stats_threshold
 
 Cue accuracy statistics for a specific threshold
 
-### Example
+#### Example
 
-### Columns
+#### Columns
 
-## params
+### params
 
 List of all algorithm training parameters
 
