@@ -109,10 +109,10 @@ Outcomes at the tree level aggregated across all cases in the data (train or tes
 
 #### Function
 
-Summarise node level outcomes to tree level.
+Create tree level outcomes by summarizing node level outcomes
 
 ```
-summarise_outcomes_tree <- function(outcomes_node) {
+create_outcomes_tree <- function(outcomes_node) {
 
 outcomes_tree <- outcomes_node |>
   dplyr::group_by(tree) |>
@@ -169,10 +169,10 @@ Outcomes at the node level across all cases decided at that node.
 
 #### Function
 
-Summarise case level outcomes to node level.
+Create outcomes at the node level by summarise case level outcomes.
 
 ```
-summarise_outcomes_node <- function(outcomes_case) {
+create_outcomes_node <- function(outcomes_case) {
 
 outcomes_node <- outcomes_case |>
   dplyr::group_by(tree, node) |>
