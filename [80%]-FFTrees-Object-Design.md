@@ -1,10 +1,16 @@
 
 The goal of this page is to document a proposed set of object designs for core internal objects within FFTrees. These objects should satisfy the following specifications:
 
+*Goals*
+
 * Consistent naming
 * Captures information at different levels of aggregation (i.e.; tree vs. node vs. case)
 * Minimal information redundancy between objects (ideally none)
 * Invites clarity on which object(s) should be used as inputs to core functions (e.g.; plot.FFTrees(), plot_tree(), predict.FFTrees())
+
+*Anti-Goals*
+
+* Breaking any current functionality
 
 I anticipate that all of these objects will be created within `FFTrees()` and stored in the returned `FFTrees` object.
 
