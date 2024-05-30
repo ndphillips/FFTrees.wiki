@@ -3,10 +3,10 @@ The goal of this page is to document a proposed set of object designs for core i
 
 *Goals*
 
-* Consistent naming
-* Captures information at different levels of aggregation (i.e.; tree vs. node vs. case)
-* Minimal information redundancy between objects (ideally none)
-* Invites clarity on which object(s) should be used as inputs to core functions (e.g.; plot.FFTrees(), plot_tree(), predict.FFTrees())
+* Create consistent naming conventions across objects within FFTrees
+* Capture information at different levels of aggregation (i.e.; tree vs. node vs. case)
+* Reduce information redundancy between objects (ideally none)
+* Invite clarity on which object(s) should be used as inputs to core functions (e.g.; plot.FFTrees(), plot_tree(), predict.FFTrees())
 
 *Anti-Goals*
 
