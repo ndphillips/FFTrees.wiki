@@ -320,3 +320,15 @@ List of training metadata
 * criterion_name
 * cue_names
 * formula
+
+# Usage
+
+## FFTrees
+
+[To do] Show how the main FFTrees fucnction will work
+
+## predict.FFTrees()
+
+[To do] Show how the main FFTrees fucnction will work
+
+
