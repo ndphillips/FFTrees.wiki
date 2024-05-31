@@ -113,6 +113,10 @@ Outcomes at the tree level aggregated across all cases in the data (train or tes
 |p_correct|The proportion of decisions that are correct across all tree nodes|integer|
 |p_error|The proportion of decisions hat are errors across all tree nodes|integer|
 
+#### Notes
+
+* Consider not including variables that can be derived (such as n_correct and n_error) and allow the user / developer to add them as needed
+
 #### Function
 
 ```
