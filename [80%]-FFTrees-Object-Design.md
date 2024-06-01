@@ -326,11 +326,3 @@ List of training metadata
 * formula
 
 # Usage
-
-## fftrees_create()
-
-[To do] Show how the fftrees_create() (https://github.com/ndphillips/FFTrees/blob/master/R/fftrees_create.R) function will work
-
-## predict.FFTrees()
-
-[To do] Show how the main FFTrees prediction function predict.FFTrees() (https://github.com/ndphillips/FFTrees/blob/master/R/predictFFTrees_function.R) will work
