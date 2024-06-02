@@ -330,8 +330,48 @@ List of training metadata
 ## FFTrees()
 
 ```
+FFTrees <- function(data_train, ...) {
 
+# Argument assertions and handling
+# ...
+
+# Grid search over outcomes
+outcomes_threshold <- create_outcomes_threshold(data_train, ...)
+
+# Determine outcomes at cue level
+outcomes_cue <- create_outcomes_cute(outcomes_threshold, ...)
+
+# Create tree definitions at the node level based on outcomes_cue
+definitions_node <- create_definitions_node(outcomes_cue, ...)
+
+# Create tree definitions at tree level based on definitions_node
+definitions_tree <- create_definitions_tree(definitions_node, params)
+
+outcomes_tree_training <- create_outcomes_tree(data = data.train,
+definitions = definitions_tree)
+
+if (!is.null(data.test)) {
+outcomes_tree_test <- create_outcomes_tree(data = data.test,
+definitions = definitions_tree)
+
+} else {
+
+outcomes_tree_test <- NULL
+
+}
+
+# Create an FFTrees object
+out <- create_fftrees(
+definitions_tree,
+definitions_node,
+outcomes_cue,
+outcomes_threshold,
+outcomes_tree_test,
+outcomes_tree_train
+)
+
+return(out)
+
+}
 
 ```
-
-
