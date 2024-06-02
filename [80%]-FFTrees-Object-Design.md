@@ -335,7 +335,7 @@ FFTrees <- function(data_train, ...) {
 # Argument assertions and handling
 # ...
 
-# Grid search over outcomes
+# Grid search over outcomes and thresholds
 outcomes_threshold <- create_outcomes_threshold(data_train, ...)
 
 # Determine outcomes at cue level
@@ -345,7 +345,7 @@ outcomes_cue <- create_outcomes_cute(outcomes_threshold, ...)
 definitions_node <- create_definitions_node(outcomes_cue, ...)
 
 # Create tree definitions at tree level based on definitions_node
-definitions_tree <- create_definitions_tree(definitions_node, params)
+definitions_tree <- create_definitions_tree(definitions_node, ...)
 
 outcomes_tree_training <- create_outcomes_tree(data = data.train,
 definitions = definitions_tree)
