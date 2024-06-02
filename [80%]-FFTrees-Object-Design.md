@@ -326,3 +326,12 @@ List of training metadata
 * formula
 
 # Usage
+
+## FFTrees()
+
+```
+
+
+```
+
+
